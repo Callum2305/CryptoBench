@@ -1,0 +1,12 @@
+Date: 2026-12-04T10:13:38
+CPU model: AMD Ryzen 5 5625U with Radeon Graphics
+Architecture: x86_64
+Physical cores: 6
+Logical CPUs: 12
+Memory: 14.9 GiB
+Power source: mains
+CPU frequency governor: performance (energy preference: performance)
+Operating system: Linux-6.8.0-147-generic-x86_64-with-glibc2.39
+Python: 3.12.3
+pyca/cryptography: 50.0.2
+OpenSSL: OpenSSL 4.0.3 29 Sep 2026

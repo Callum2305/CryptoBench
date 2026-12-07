@@ -1,0 +1,6 @@
+# my_project.py needs only pyca/cryptography (50 or later) and the standard library.
+# Install the same version in both environments.
+cryptography==50.0.2
+
+# analyse.py uses matplotlib for the plots.
+matplotlib==3.11.2

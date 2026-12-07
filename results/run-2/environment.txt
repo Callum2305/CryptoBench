@@ -1,0 +1,12 @@
+Date: 2026-12-04T17:36:02
+CPU model: AMD Ryzen 5 3600 6-Core Processor
+Architecture: x86_64
+Physical cores: 6
+Logical CPUs: 12
+Memory: 31.3 GiB
+Power source: battery
+CPU frequency governor: schedutil
+Operating system: Linux-7.3.3-100.fc43.x86_64-x86_64-with-glibc2.42
+Python: 3.12.16
+pyca/cryptography: 50.0.2
+OpenSSL: OpenSSL 4.0.3 29 Sep 2026
